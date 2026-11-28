@@ -1,4 +1,4 @@
-# Sleep-Time Self-Improving Agent Harness
+# Daily Reflection for Self-Improving AI Agents
 
 > Decoupled architectural synthesis and agent-digestible implementation blueprint for building non-degrading, sleep-time reflective AI agent harnesses across Gemini Web, Google Antigravity, Claude Code, Cursor, Windsurf, GitHub Copilot, and custom MCP stacks.
 

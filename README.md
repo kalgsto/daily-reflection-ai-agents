@@ -1,4 +1,4 @@
-# Sleep-Time Self-Improving Agent Harness
+# Daily Reflection for Self-Improving AI Agents
 
 An architectural synthesis and decoupled, agent-digestible implementation blueprint for turning multi-surface AI setups into bounded, capability-preserving self-improving harnesses without triggering Context Collapse, instruction dilution, or split-brain rule drift.
 
