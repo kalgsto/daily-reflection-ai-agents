@@ -1,0 +1,9 @@
+# Sleep-Time Self-Improving Agent Harness
+
+> Decoupled architectural synthesis and agent-digestible implementation blueprint for building non-degrading, sleep-time reflective AI agent harnesses across Gemini Web, Google Antigravity, Claude Code, Cursor, Windsurf, GitHub Copilot, and custom MCP stacks.
+
+## Primary Specifications
+
+- [Agent-Digestible Implementation Blueprint](https://kalgsto.github.io/sleep-time-agent-harness/AGENT_HARNESS_BLUEPRINT.md): Token-dense Markdown specification with read-only Phase 0 surface discovery, 6-point interference audit, four-ring progressive disclosure mapping, `evolution_ledger.json` schema, and Tier 1-3 rollout contracts.
+- [Architectural Essay (HTML)](https://kalgsto.github.io/sleep-time-agent-harness/): True-black (`#000000`, WCAG AAA) visual synthesis of 2025-2026 agentic harness and context-engineering research.
+- [GitHub Repository](https://github.com/kalgsto/sleep-time-agent-harness): Source files, Keep a Changelog release notes, and MIT License.
