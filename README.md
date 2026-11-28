@@ -1,6 +1,6 @@
 # Daily Reflection for Self-Improving AI Agents
 
-An architectural synthesis and decoupled, agent-digestible implementation blueprint for turning multi-surface AI setups into bounded, capability-preserving self-improving harnesses without triggering Context Collapse, instruction dilution, or split-brain rule drift.
+No custom agents to build and no runaway overnight token loops. This is a lightweight organization and daily (or manual on-demand) review pattern for the off-the-shelf AI assistants you already use (Gemini, Claude, Claude Code, Cursor, Windsurf, GitHub Copilot, or Google Antigravity) - designed to cut wasted context tokens per prompt while preventing Context Collapse, instruction dilution, and split-brain rule drift.
 
 ## Live Links
 

@@ -1,6 +1,6 @@
-# Agent-Digestible Implementation Blueprint: Sleep-Time Self-Improving Harness
+# Agent-Digestible Implementation Blueprint: Daily Reflection for Self-Improving AI Agents
 
-> **Purpose of This Document:** This specification is engineered for AI coding and workflow agents (Gemini Web, Google Antigravity, Claude Code, Cursor, Windsurf, GitHub Copilot, Cline/Roo Code, OpenCode, or custom MCP agents) to read, adapt, and implement into a user's specific environment. It pairs with the human-readable architectural essay *Daily Sleep-Time Reflection Beats Hot-Path Self-Editing*.
+> **Purpose of This Document:** No custom agents need to be built and no unattended overnight loops are required. This specification is engineered for the existing AI coding and workflow assistants a user already runs (Gemini Web, Google Antigravity, Claude Code, Cursor, Windsurf, GitHub Copilot, Cline/Roo Code, OpenCode, or custom MCP setups) to organize instructions, memories, skills, and a brief daily or on-demand review pass that reduces per-prompt token waste. It pairs with the human-readable architectural essay *Daily Reflection for Self-Improving AI Agents*.
 
 ## 0. Mandatory Execution Contract for the Reading Agent
 

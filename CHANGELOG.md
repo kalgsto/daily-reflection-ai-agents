@@ -2,6 +2,11 @@
 
 All notable changes to this repository are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [v1.0.2] - 2026-11-28
+
+### Changed
+- Clarified upfront across the hero lead, Open Graph/Twitter link preview descriptions, architecture diagram caption, `README.md`, and `AGENT_HARNESS_BLUEPRINT.md` that this pattern works with existing off-the-shelf AI assistants (no custom agents to build, no unattended overnight token loops) and reduces per-prompt context token burn.
+
 ## [v1.0.1] - 2026-11-28
 
 ### Changed
