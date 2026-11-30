@@ -6,16 +6,16 @@ No custom agents to build and no runaway overnight token loops. This is a lightw
 
 | Artifact | Audience | Link |
 | :--- | :--- | :--- |
-| **Architectural Essay** (`index.html`) | Human engineers & collaborators (true-black `#000000`, WCAG AAA `>= 8.3:1` contrast) | [https://kalgsto.github.io/sleep-time-agent-harness/](https://kalgsto.github.io/sleep-time-agent-harness/) |
-| **Implementation Blueprint** (`AGENT_HARNESS_BLUEPRINT.md`) | AI coding & workflow agents (raw token-dense Markdown, zero HTML boilerplate) | [https://kalgsto.github.io/sleep-time-agent-harness/AGENT_HARNESS_BLUEPRINT.md](https://kalgsto.github.io/sleep-time-agent-harness/AGENT_HARNESS_BLUEPRINT.md) |
-| **Agent Discovery Index** (`llms.txt`) | Automated LLM crawlers & URL fetchers | [https://kalgsto.github.io/sleep-time-agent-harness/llms.txt](https://kalgsto.github.io/sleep-time-agent-harness/llms.txt) |
+| **Architectural Essay** (`index.html`) | Human engineers & collaborators (true-black `#000000`, WCAG AAA `>= 8.3:1` contrast) | [https://kalgsto.github.io/daily-reflection-ai-agents/](https://kalgsto.github.io/daily-reflection-ai-agents/) |
+| **Implementation Blueprint** (`AGENT_HARNESS_BLUEPRINT.md`) | AI coding & workflow agents (raw token-dense Markdown, zero HTML boilerplate) | [https://kalgsto.github.io/daily-reflection-ai-agents/AGENT_HARNESS_BLUEPRINT.md](https://kalgsto.github.io/daily-reflection-ai-agents/AGENT_HARNESS_BLUEPRINT.md) |
+| **Agent Discovery Index** (`llms.txt`) | Automated LLM crawlers & URL fetchers | [https://kalgsto.github.io/daily-reflection-ai-agents/llms.txt](https://kalgsto.github.io/daily-reflection-ai-agents/llms.txt) |
 
 ## Quick Start: Point Your AI Agent at This Repository
 
-Pass [https://kalgsto.github.io/sleep-time-agent-harness/AGENT_HARNESS_BLUEPRINT.md](https://kalgsto.github.io/sleep-time-agent-harness/AGENT_HARNESS_BLUEPRINT.md) (or a local copy of `AGENT_HARNESS_BLUEPRINT.md`) to your AI agent (Gemini Web, Google Antigravity, Claude Code, Cursor, Windsurf, GitHub Copilot, or a custom MCP client) with this read-only bootstrap prompt:
+Pass [https://kalgsto.github.io/daily-reflection-ai-agents/AGENT_HARNESS_BLUEPRINT.md](https://kalgsto.github.io/daily-reflection-ai-agents/AGENT_HARNESS_BLUEPRINT.md) (or a local copy of `AGENT_HARNESS_BLUEPRINT.md`) to your AI agent (Gemini Web, Google Antigravity, Claude Code, Cursor, Windsurf, GitHub Copilot, or a custom MCP client) with this read-only bootstrap prompt:
 
 ```text
-Read https://kalgsto.github.io/sleep-time-agent-harness/AGENT_HARNESS_BLUEPRINT.md in full before taking any action.
+Read https://kalgsto.github.io/daily-reflection-ai-agents/AGENT_HARNESS_BLUEPRINT.md in full before taking any action.
 1. Run Phase 0 and Phase 1 strictly READ-ONLY: discover which AI surfaces, memories, rules, skills, schedules, and MCP configs exist in my setup, and audit them against the 6 failure anti-patterns and token budgets.
 2. Do NOT modify any files or memories yet. Present a concise, confirm-first Diagnostic Matrix of contradictions, duplicates, and monoliths found in my actual environment, then recommend how Tier 1, Tier 2, or Tier 3 maps cleanly onto my stack.
 ```

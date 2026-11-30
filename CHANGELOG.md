@@ -2,6 +2,11 @@
 
 All notable changes to this repository are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [v1.0.3] - 2026-11-30
+
+### Changed
+- Renamed repository from `sleep-time-agent-harness` to `daily-reflection-ai-agents` and updated canonical GitHub Pages, Open Graph, `README.md`, and `llms.txt` URLs.
+
 ## [v1.0.2] - 2026-11-28
 
 ### Changed
